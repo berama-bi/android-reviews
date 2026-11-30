@@ -13939,7 +13939,7 @@
     "score": 1,
     "date": "2025-06-03 09:06:37",
     "content": "Hallo Liebe Swisscom, ich kann mich nicht mehr anmelden! Login funktioniert nicht und wird mit einer Fehlermeldung \"Versuchen Sie es später nochmals\" quittiert!! Die Abo Daten bzw Profildaten koennen so nicht angezeigt fehler. Da kommt leider ein Systemfehler. Da ist aktuell ein Problem. Koennen Sie das bitte fixen? So ist die App unbrauchbar und jaa liebe SC App x-mal de-installiert und installiert. Danke für eine schnelle Lösung.",
-    "thumbs_up": 58,
+    "thumbs_up": 59,
     "app_version": "11.22.1",
     "reply": "Hallo Roberto, vielen Dank für deine Bewertung und das Feedback. Es tut mir leid zu lesen, dass Probleme mit der App bestehen. Dieses Problem ist bei unseren Spezialisten bekannt und wird schnellstmöglich behoben. Bitte habe noch etwas Geduld und Verständnis. Wünsche dir einen wunderschönen Tag und sende liebe Grüsse, Dorothea Online Care Team 🌷"
   },
@@ -62080,12 +62080,12 @@
     "provider": "swisscom",
     "app_id": "com.swisscom.tv2",
     "language": "de",
-    "review_id": "b96df448-1ef6-4fe5-9c1d-8a8fe78d1278",
+    "review_id": "e4039a2c-30fe-44a4-a21d-539ab46a95a9",
     "user": "Ein Google-Nutzer",
     "score": 1,
-    "date": "2026-11-27 21:24:24",
-    "content": "Unglaublich bei jedem update funktioniert etwas nicht mehr!Mit dem update von heute geht bei gewissen Sender z.b Telelombardia das vorspulen um 30 sek.bei aktuellen sendungen nicht mehr ,es wird 45min vorgespult(bei der sendung von 20.00 uhr z.b die noch am laufen war und ich um 20.30 von anfang schauen wollte!!!und beim zurückspulen wird auch vorgespult,ich kann auch nicht an den Anfang zurück.sorry was soll das,kann man so nicht mehr schauen,bitte dringend korrigieren!",
-    "thumbs_up": 3,
+    "date": "2026-11-28 23:00:48",
+    "content": "funktioniert nicht auf meinem Lenovo Tablet. und dies schon seit etlichen Wochen. aber bezahlen darf ich jeden Monat die volle Gebühr.",
+    "thumbs_up": 0,
     "app_version": "7.12.5",
     "reply": null
   },
@@ -62942,20 +62942,6 @@
     "thumbs_up": 0,
     "app_version": "7.9.3",
     "reply": null
-  },
-  {
-    "app_name": "blue tv",
-    "provider": "swisscom",
-    "app_id": "com.swisscom.tv2",
-    "language": "de",
-    "review_id": "89f04c3b-ce04-4e80-bcbd-f753eed60ae5",
-    "user": "Ein Google-Nutzer",
-    "score": 3,
-    "date": "2026-08-19 23:02:34",
-    "content": "Nach vielen patches funktioniert so langsam wieder alles. Dachte ich die neuen Updates machen wieder Ärger. e.g. Aufnahmen Übersicht. Warum kann sie Swisscom keine Updates.",
-    "thumbs_up": 4,
-    "app_version": "7.9.3",
-    "reply": "Hallo Alfred Geers, herzlichen Dank für deine tolle Bewertung mit 4 ⭐. Es freut mich sehr, dass du mit unserer App soweit zufrieden bist. Dein Feedback betreffend der Auflösung, werde ich gerne an unsere Spezialisten weiterleiten. Wünsche dir weiterhin viel Freude und einen schönen Tag. Liebe Grüsse, Corin Online Care Team 💙."
   },
   {
     "app_name": "blue tv",
@@ -64230,20 +64216,6 @@
     "thumbs_up": 0,
     "app_version": "7.6.1",
     "reply": "Hallo Patrick, Swisscom blue TV App sind wieder voll verfügbar. Falls weiterhin eine Fehlermeldung angezeigt wird, bitte die APP schliessen und neu starten.\nVielen Dank für deine Geduld und Entschuldigung für die Unannehmlichkeiten. Liebe Grüsse, Mirko Online Care Team"
-  },
-  {
-    "app_name": "blue tv",
-    "provider": "swisscom",
-    "app_id": "com.swisscom.tv2",
-    "language": "de",
-    "review_id": "21be4bef-7e16-4e75-ab42-f3102b227d38",
-    "user": "Ein Google-Nutzer",
-    "score": 2,
-    "date": "2026-02-02 17:44:33",
-    "content": "in letzten Zeit zuviele Bugs.",
-    "thumbs_up": 2,
-    "app_version": "7.6.1",
-    "reply": "Hallo Fabian. Vielen Dank für deine Bewertung und dein Feedback. Es tut mir leid zu lesen, dass du aktuell mit der App nicht zufrieden bist. Wir optimieren und verbessern diese laufend. Gerne gebe ich dein Feedback intern weiter. Ich wünsche dir einen schönen Nachmittag. Liebe Grüsse Janine, Online Care Team."
   },
   {
     "app_name": "blue tv",
@@ -157105,6 +157077,20 @@
     "content": "Perfetta",
     "thumbs_up": 0,
     "app_version": "1.0.0",
+    "reply": null
+  },
+  {
+    "app_name": "my yallo",
+    "provider": "yallo",
+    "app_id": "ch.yallo.selfcare",
+    "language": "de",
+    "review_id": "73338981-e488-427c-ad36-5a0058109f76",
+    "user": "Daniel Mettler",
+    "score": 2,
+    "date": "2026-11-29 04:54:16",
+    "content": "die Anwendung bleibt ständig hängen, wollte es updaten, gibt aber offensichtlich kein Update",
+    "thumbs_up": 0,
+    "app_version": "5.5.0",
     "reply": null
   },
   {
@@ -263295,7 +263281,7 @@
     "content": "Streamen auf Android TV geht nicht mehr.",
     "thumbs_up": 0,
     "app_version": "3.2621.01",
-    "reply": "Danke für Ihr Feedback. Bitte entschuldigen Sie uns für die Unannehmlichkeiten. Wir haben das Problem erkannt und werden sobald wie möglich eine neue App-Version ausrollen. Beste Grüsse, Quickline"
+    "reply": "Danke für Ihr Feedback. Bitte entschuldigen Sie uns für die Unannehmlichkeiten. Mit der App Version 3.2623.02 funktioniert Google casting wieder. Von Android wird nun eine zusätzliche Berechtigung verlangt, damit die Zielgeräte gefunden werden können. Beste Grüsse, Quickline"
   },
   {
     "app_name": "quickline tv",
@@ -263309,7 +263295,7 @@
     "content": "Seit dem letzten Update ist es leider nicht mehr möglich, auf einen TV mit Chromecast zu streamen. Berechtigungen der App können auch nicht angepasst werden.",
     "thumbs_up": 0,
     "app_version": "3.2621.01",
-    "reply": "Danke für Ihr Feedback. Bitte entschuldigen Sie uns für die Unannehmlichkeiten. Wir haben das Problem erkannt und werden sobald wie möglich eine neue App-Version ausrollen. Beste Grüsse, Quickline"
+    "reply": "Danke für Ihr Feedback. Bitte entschuldigen Sie uns für die Unannehmlichkeiten. Mit der App Version 3.2623.02 funktioniert Google casting wieder. Von Android wird nun eine zusätzliche Berechtigung verlangt, damit die Zielgeräte gefunden werden können. Beste Grüsse, Quickline"
   },
   {
     "app_name": "quickline tv",
