@@ -62365,7 +62365,7 @@
     "score": 1,
     "date": "2026-11-29 19:41:28",
     "content": "Unglaublich bei jedem update funktioniert etwas nicht mehr!Mit dem update von heute geht bei gewissen Sender z.b Telelombardia das vorspulen um 30 sek.bei aktuellen sendungen nicht mehr ,es wird 45min vorgespult(bei der sendung von 20.00 uhr z.b die noch am laufen war und ich um 20.30 von anfang schauen wollte kann ich nur 1h zurück!und beim zurückspulen wird auch vorgespult,ich kann auch nicht an den Anfang zurück.sorry was soll das,kann man so nicht mehr schauen,bitte dringend korrigieren!",
-    "thumbs_up": 3,
+    "thumbs_up": 4,
     "app_version": "7.12.5",
     "reply": null
   },
@@ -188514,6 +188514,20 @@
     "provider": "sunrise",
     "app_id": "ch.sunrise.mein.konto",
     "language": "de",
+    "review_id": "848aacc1-ef95-4e40-90a1-42586ec3d108",
+    "user": "Wolfgang Gstöttenmayer",
+    "score": 1,
+    "date": "2026-12-11 11:38:36",
+    "content": "Sagt mal ,was ist schon wieder los mit dieser App? Schon wieder kannst dich nicht einloggen. Den 3.Tag schon. Ekelhaft",
+    "thumbs_up": 2,
+    "app_version": "7.6.64",
+    "reply": null
+  },
+  {
+    "app_name": "mysunrise",
+    "provider": "sunrise",
+    "app_id": "ch.sunrise.mein.konto",
+    "language": "de",
     "review_id": "c5abf882-10a8-4099-b066-64d89bc02ec5",
     "user": "Maks Events",
     "score": 1,
@@ -215975,6 +215989,20 @@
     "content": "Lol, warum steht in der Beschreibung, dass ich ein iPhone benötige? Copy Paste vom Appstore? ;-)",
     "thumbs_up": 0,
     "app_version": "1.0.1.15742",
+    "reply": null
+  },
+  {
+    "app_name": "mysunrise",
+    "provider": "sunrise",
+    "app_id": "ch.sunrise.mein.konto",
+    "language": "fr",
+    "review_id": "b58c8cd1-c7d0-4214-bc7e-c7f2a27c58f5",
+    "user": "Jonathan PIGNARD",
+    "score": 1,
+    "date": "2026-12-11 09:11:52",
+    "content": "Sunrise m’a trop facturé une option (cela peut arriver). Je me suis plaint au service client bien avant l’echeance de ma facture, cependant rien n’a été fait, et j’ai du payer ce supplement indu (alors que je suis client depuis de nombreuses années).",
+    "thumbs_up": 0,
+    "app_version": "7.6.64",
     "reply": null
   },
   {
@@ -258995,7 +259023,7 @@
     "score": 1,
     "date": "2025-02-23 19:39:05",
     "content": "Warum ist Salt TV auf der Apple Box \"gratis\" und warum müssen Android TV Benutzer nochmals zahlen? Sind zwei Geräte kaufen umweltfreundlich? Ich habe ein Android TV Chromcast und muss extra eine zweite Box kaufen, um TV zu schauen? Schämt Euch SALT, das ist nicht sehr umweltfreundlich und dann mit der der Internetbox einen auf grün machen.",
-    "thumbs_up": 4,
+    "thumbs_up": 5,
     "app_version": "2.2442.1",
     "reply": "Hallo, dank der Smart-TV-Option können unsere Kunden den Zugang zu anderen Großbildschirmen (kompatible Smart-TVs) aktivieren und Salt TV gleichzeitig auf bis zu 5 Großbildschirmen nutzen, ohne eine zusätzliche TV-Box kaufen zu müssen und das gilt für Nutzer der Apple TV Box als auch für die der Salt TV Box. Grüsse, Sarah"
   },
@@ -259079,7 +259107,7 @@
     "score": 1,
     "date": "2024-11-08 21:30:48",
     "content": "Hey Salt, ihr wollt wirklich die Kunden nicht verstehen. Wir warten seit Jahren, dass endlich SaltTv auf GooleTv kommt da die AppleBox das Letzte ist und ihr wollt uns dafür zu bezahlen? Die Kunden wollen nicht noch einen Fernseher anschliessen, sondern mit einer App die funktioniert. Bitte spart euch eure ChatBot Antwort!",
-    "thumbs_up": 4,
+    "thumbs_up": 5,
     "app_version": "2.2437.0",
     "reply": "Hallo, Kunden können zwischen der Salt TV Box oder der Apple TV Box entscheiden. Durch die Smart TV-Option kann man den Zugang zu weiteren Grossbildschirmen freischalten und Salt TV gleichzeitig auf bis zu fünf Grossbildschirmen nutzen, ohne dass dafür eine zusätzliche TV Box gekauft werden muss. Diese kann freiwillig aktiviert werden. Gruss, Sarah"
   },
@@ -259163,7 +259191,7 @@
     "score": 1,
     "date": "2024-08-18 13:14:40",
     "content": "Auf Apple TV Box ist die App kostenlos und bei Android User also Goggle TV muss man monatlich zahlen im Abo. Das ist einfach nur frech.",
-    "thumbs_up": 4,
+    "thumbs_up": 5,
     "app_version": "2.2416.0",
     "reply": "Hallo, das ist nicht korrekt. Die Smart-TV Option ist für jeden zahlpflichtig egal ob Apple TV Box oder Salt TV Box. Durch die Smart TV-Option können unsere Kunden den Zugang zu weiteren Grossbildschirmen haben, ohne zusätzliche TV Box. Wir bieten unseren Kunden einen klaren Mehrwert, der sich im attraktiven Preis widerspiegelt. Gruss, Sarah"
   },
@@ -259177,7 +259205,7 @@
     "score": 1,
     "date": "2024-07-07 17:58:52",
     "content": "Es hätte so schön sein können, endlich die ansonsten unnütze Apple-TV Box loszuwerden. Die verbraucht nur unnötig Strom, LAN-Port und einen HDMI Platz den ich sonst gerne andersweitig benutzen würde. Aber eine App für den TV im zusätzlichen Abo anzubieten ist doch ein Witz oder? Ihr könnt gerne die Box haben und das TV-Abo auf diese eine benutzte Android-TV App reduzieren. Kommt das nicht billiger anstelle die Apple-TV Box den Kunden zu verschenken?",
-    "thumbs_up": 10,
+    "thumbs_up": 11,
     "app_version": null,
     "reply": "Hallo, durch die Smart TV-Option können unsere Kunden den Zugang zu weiteren Grossbildschirmen freischalten (kompatible Smart TVs) und Salt TV gleichzeitig auf bis zu fünf Grossbildschirmen nutzen, ohne eine zusätzliche TV Box. Wir bieten unseren Kunden einen klaren Mehrwert, der sich im äusserst attraktiven Preis widerspiegelt. Gruss, Sarah"
   },
@@ -259205,7 +259233,7 @@
     "score": 1,
     "date": "2024-06-29 19:31:22",
     "content": "unbelievable! to pay the usage of the app as customer is a ridiculous and ripp off",
-    "thumbs_up": 7,
+    "thumbs_up": 8,
     "app_version": "2.2416.0",
     "reply": "Hello, existing customers do not pay for the Salt TV app but only for the Smart TV option. This option allows our customers to activate access to additional large screens and use Salt TV on up to five large screens simultaneously without an additional TV box. We offer our customers clear added value, which is reflected in the attractive price.Sarah"
   },
@@ -259233,7 +259261,7 @@
     "score": 1,
     "date": "2024-06-19 12:14:40",
     "content": "ich soll monatlich 4,95 für die Nutzung zahlen,während die Smartphoneapp gratis ist? Am liebsten 0 Sterne",
-    "thumbs_up": 14,
+    "thumbs_up": 15,
     "app_version": "2.2416.0",
     "reply": "Hallo, durch die Smart TV-Option können unsere Kunden den Zugang zu weiteren Grossbildschirmen freischalten (kompatible Smart TVs) und Salt TV gleichzeitig auf bis zu fünf Grossbildschirmen nutzen, ohne eine zusätzliche TV Box. Wir bieten unseren Kunden einen klaren Mehrwert, der sich im äusserst attraktiven Preis widerspiegelt. Gruss, Sarah"
   },
