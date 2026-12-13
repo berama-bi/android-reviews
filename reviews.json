@@ -8297,7 +8297,7 @@
     "score": 5,
     "date": "2026-11-11 17:29:56",
     "content": "Bei mir funktionniert die App einwandfrei. Ich finde sie sehr nützlich.",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "11.35.0",
     "reply": "Hallo Werner M, Vielen Dank für deine positive Rückmeldung! Es freut uns, dass die App bei dir einwandfrei funktioniert und du sie nützlich findest. LG, Yari Online Care Team"
   },
@@ -8423,7 +8423,7 @@
     "score": 5,
     "date": "2026-10-10 20:43:15",
     "content": "Swisscom ist einfach der beste Anbieter. Immer guten Empfang..",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "11.34.1",
     "reply": "Liebe Christina, vielen Dank für die tolle Rückmeldung und für die 5 ⭐! Es freut uns sehr zu lesen, dass du mit unserem Empfang und unserem Service so zufrieden sind. Schön, dass du dich für Swisscom entschieden hast. 😊 Ich wünsche dir einen angenehmen Tag und sende dir liebe Grüsse, Corin Online Care Team 💙."
   },
@@ -8437,7 +8437,7 @@
     "score": 4,
     "date": "2026-10-09 11:45:59",
     "content": "bin zufrieden,für mich auf jeden Fall SwissCom.",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "11.34.1",
     "reply": "Hallo Cecile, vielen Dank für deine 4 ⭐ Bewertung und dein Feedback. Es freut mich, dass du mit unserer App zufrieden bist. Ich wünsche dir einen schönen Tag und sende dir liebe Grüsse, Isabel Online Care Team.🌻"
   },
@@ -78166,20 +78166,6 @@
     "provider": "swisscom",
     "app_id": "com.swisscom.tv2",
     "language": "de",
-    "review_id": "467b16b5-7841-49dc-a27c-bbfcbf828ca0",
-    "user": "Ein Google-Nutzer",
-    "score": 1,
-    "date": "2022-05-29 06:46:12",
-    "content": "Wenn ich auf den Papierkorb gehe, kommt die Fehlermeldung: Die Inhalte konnten nicht geladen werden, bitte versuchen Sie es später nochmals. Bitte beheben Sie diesen Fehler.",
-    "thumbs_up": 2,
-    "app_version": "5.3.4",
-    "reply": "Hallo Marcel, danke für deine Bewertung und Rückmeldung. Ich empfehle dir das Update 5.4.0 durchzuführen. Allerdings muss dies selbständig in den Einstellungen aktiviert werden👍. Danach sollte es wieder funktionieren. Wünsche dir einen angenehmen Nachmittag und sende dir liebe Grüsse, Dorothea, Online Care Team"
-  },
-  {
-    "app_name": "blue tv",
-    "provider": "swisscom",
-    "app_id": "com.swisscom.tv2",
-    "language": "de",
     "review_id": "1615654f-f438-46a8-9e5e-752be4a7005a",
     "user": "Ein Google-Nutzer",
     "score": 1,
@@ -126499,7 +126485,7 @@
     "score": 5,
     "date": "2024-03-07 17:12:57",
     "content": "Super, finalement un logo classe!",
-    "thumbs_up": 15,
+    "thumbs_up": 14,
     "app_version": "6.1.0",
     "reply": "Bonjour Carlos Martins, merci pour tes 5 étoiles 💙. Nous te souhaitons de bons moments de divertissement avec blue TV. Meilleurs messages, Nathalie Online Care Team"
   },
@@ -186232,6 +186218,20 @@
     "provider": "yallo",
     "app_id": "com.smith.production",
     "language": "fr",
+    "review_id": "c4e745aa-0d88-42b9-aaaf-186c66a6069d",
+    "user": "Jack",
+    "score": 1,
+    "date": "2026-12-11 20:37:38",
+    "content": "le programme TV de Yallo = on ne peut pas lui faire confiance, truffé d'erreurs 🤦🏼‍♂️",
+    "thumbs_up": 0,
+    "app_version": "2.0.27",
+    "reply": null
+  },
+  {
+    "app_name": "yallo tv",
+    "provider": "yallo",
+    "app_id": "com.smith.production",
+    "language": "fr",
     "review_id": "a5d96a8a-e913-45c3-921c-4e591ee3f9ab",
     "user": "Edouard CAMPOS",
     "score": 3,
@@ -188519,7 +188519,7 @@
     "score": 1,
     "date": "2026-12-11 11:38:36",
     "content": "Sagt mal ,was ist schon wieder los mit dieser App? Schon wieder kannst dich nicht einloggen. Den 3.Tag schon. Ekelhaft",
-    "thumbs_up": 2,
+    "thumbs_up": 4,
     "app_version": "7.6.64",
     "reply": null
   },
@@ -228673,6 +228673,20 @@
     "content": "App molto utile",
     "thumbs_up": 0,
     "app_version": "1.0.1.15742",
+    "reply": null
+  },
+  {
+    "app_name": "sunrise tv",
+    "provider": "sunrise",
+    "app_id": "com.lgi.upcch",
+    "language": "de",
+    "review_id": "6bde4846-2449-45ee-b47b-a20216a39d0b",
+    "user": "Beatrice Wapp",
+    "score": 3,
+    "date": "2026-12-12 10:34:24",
+    "content": "Eigentlich gute App, aber im TV-Guide wird je länger je mehr eine andere Folge einer Serie beschrieben als die tatsächlich ausgestrahlte.",
+    "thumbs_up": 0,
+    "app_version": "5.31.15511",
     "reply": null
   },
   {
