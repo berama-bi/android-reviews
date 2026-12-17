@@ -4,6 +4,20 @@
     "provider": "wingo",
     "app_id": "com.swisscom.mywingo",
     "language": "de",
+    "review_id": "499e67c7-0898-42f9-8d00-6b1a3c34f133",
+    "user": "Anita Fuchs",
+    "score": 5,
+    "date": "2026-12-15 15:53:38",
+    "content": "sehr gut",
+    "thumbs_up": 0,
+    "app_version": "12.0.1",
+    "reply": null
+  },
+  {
+    "app_name": "mywingo",
+    "provider": "wingo",
+    "app_id": "com.swisscom.mywingo",
+    "language": "de",
     "review_id": "f09d7c9b-526b-4521-830a-159ad8c65e10",
     "user": "Josef Hubli",
     "score": 5,
@@ -7641,6 +7655,20 @@
     "content": "Login funktioniert, trotz Abo, nicht...",
     "thumbs_up": 7,
     "app_version": "1.0.0",
+    "reply": null
+  },
+  {
+    "app_name": "wingo tv",
+    "provider": "wingo",
+    "app_id": "com.swisscom.tv2.wingo",
+    "language": "fr",
+    "review_id": "f6edf51d-ba38-423f-b258-f1bf29750296",
+    "user": "Daniel Perrin",
+    "score": 5,
+    "date": "2026-12-15 20:09:28",
+    "content": "tout ok",
+    "thumbs_up": 0,
+    "app_version": "2.13.0",
     "reply": null
   },
   {
@@ -62267,7 +62295,7 @@
     "score": 1,
     "date": "2026-12-14 21:40:33",
     "content": "achtung seit dem letzten update wurde eine gesamte serien aufnahme gelöscht!!! man bezahlt sehr viel geld und dann sowas. (aufnahmen werden im suchfeld nicht mehr angezeigt. erst nach dem 3. oder 4. mal bei der suche erscheinen aufnahmen. wen ich matrix eingebe, werden die filme die auf VOD zum kaufen oder mieten angezeigt oder was im tv läuft, nicht aber was ich vor gewisser zeit aufgenommen habe. bitte umgehend reparieren!!)",
-    "thumbs_up": 1,
+    "thumbs_up": 2,
     "app_version": "7.13.1",
     "reply": "Hallo damian, danke dir für das Feedback und die Bewertung. Wir werden die Rückmeldung an unsere Entwickler weitergeben. Falls du Fragen zu einzelnen Funktionen hast, sind wir auch gern persönlich für dich da. Du kannst uns über diverse Wege erreichen: https://www.swisscom.ch/de/privatkunden/hilfe/kontakt.html. Liebe Grüsse, Corin, Online Care Team"
   },
@@ -62295,7 +62323,7 @@
     "score": 1,
     "date": "2026-12-13 18:12:44",
     "content": "Unsere Aufnahmen nicht abrufbar. Mit Home TV, über die TV-Box alle Aufnahmen verfügbar. Auf unseren Handys und dem Tablet sind die teilweise weg? Bildtafel ist da. Keine Episoden. Haben Swisscom TV und Internet, dachten das läuft zuverlässig. Mit div. Abos kostet das jeden Monat über 240 Sfr.! Superteuer! Samsung S23 Ultra Samsung S23 + Samsung Galaxy Tab S10 Ultra Handys mit Swisscom Abos Tablet über Swisscom Router-WLAN App deinstalliert und neu geladen, Cache leeren, etc etc. Nix hilft.",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "7.13.0",
     "reply": null
   },
@@ -188449,7 +188477,7 @@
     "score": 1,
     "date": "2026-10-13 20:32:23",
     "content": "Das wichtigste feature wäre, die verbrauchten roaming Daten anzuzeigen, leider fehlanzeige.",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "5.5.0",
     "reply": null
   },
@@ -188563,6 +188591,20 @@
     "content": "l'app in se non è utile, manca una panoramica dell'utilizzo dei dati. basta copiare l'app Yallo per avere un app completa. è pesante, impiega molto tempo per passare da una pagina a un'altra, è frustrante da far rallentare pure il telefono. modifiche da fare; aggiungere consumi, telefonate e dati. alleggerire l'app.",
     "thumbs_up": 1,
     "app_version": "5.2.0",
+    "reply": null
+  },
+  {
+    "app_name": "mysunrise",
+    "provider": "sunrise",
+    "app_id": "ch.sunrise.mein.konto",
+    "language": "de",
+    "review_id": "65598981-d0d4-4d4c-b1cd-e3403e5b01cf",
+    "user": "b ka",
+    "score": 1,
+    "date": "2026-12-15 21:09:04",
+    "content": "App funktioniert nicht Kein Login möglich. Bei Aufruf der App immer Meldung : unbekannter Fehler.",
+    "thumbs_up": 1,
+    "app_version": "7.6.64",
     "reply": null
   },
   {
@@ -229142,20 +229184,6 @@
     "provider": "sunrise",
     "app_id": "com.lgi.upcch",
     "language": "de",
-    "review_id": "6016a8ab-b536-4c57-8220-dca381899fcb",
-    "user": "Christian Mathis",
-    "score": 3,
-    "date": "2026-08-18 19:31:30",
-    "content": "Läuft gut, stürzt ab und zu ab...",
-    "thumbs_up": 0,
-    "app_version": "5.26.14007",
-    "reply": null
-  },
-  {
-    "app_name": "sunrise tv",
-    "provider": "sunrise",
-    "app_id": "com.lgi.upcch",
-    "language": "de",
     "review_id": "742ec0b6-02fd-4d58-b2e2-376a161fbc1c",
     "user": "Sk",
     "score": 4,
@@ -260915,20 +260943,6 @@
     "content": "Die App ist OK... Leider aber auch nicht mehr. Vor allem fehlt die Unterstützung für Android TV. - Die Apple TV Box ist eine Katastrophe und ich möchte die App endlich direkt auf meinem Smart TV nutzen können...",
     "thumbs_up": 7,
     "app_version": null,
-    "reply": null
-  },
-  {
-    "app_name": "salt tv",
-    "provider": "salt",
-    "app_id": "salt.tv.play",
-    "language": "de",
-    "review_id": "4201210f-f6ed-48e6-ba5a-42b636690321",
-    "user": "Ein Google-Nutzer",
-    "score": 1,
-    "date": "2020-01-18 10:35:21",
-    "content": "App unterstützt kein Miracast Steaming via Cast unter Android 9. Die App will, dass ich einen Google Chromecast Spion in unserem Haushalt installiere. Was ein absolutes No-Go ist. Fixt das und ihr bekommt später 4 Sterne.",
-    "thumbs_up": 1,
-    "app_version": "2.1921.1",
     "reply": null
   },
   {
