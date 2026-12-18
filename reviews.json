@@ -6547,7 +6547,7 @@
     "score": 3,
     "date": "2026-08-10 11:54:10",
     "content": "App an sich ist ok. Jedoch ist die Replayfunktion bei Serien völlig unübersichtlich. Es erscheinen Episoden, die nicht gespielt werden können. Ein Aufnahmedatum der Episode würde die ÜBErsicht verbessern. Was nützt mich Staffel xxx Episode yyy? Wenn ich nicht sehen kann ob das vor einigen Tag oder Wochen aufgenommen wurde🙈🙈🙈🙈",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "2.9.0",
     "reply": null
   },
@@ -6631,7 +6631,7 @@
     "score": 1,
     "date": "2026-07-12 12:34:42",
     "content": "Müsst ihr diese App unbedingt noch schlechter machen? Die neue Darstellung der Aufnahmen, beendete und geplante Aufnahmen ducheinander angezeigt, sodass die Sortierung nach Datum nur noch ein Witz ist, ist absolut unbrauchbar. Die bisherigen Fehler und Mängel sind immer noch vorhanden und 500 Zeichen reichen nicht einmal für 2 davon. Macht doch endlich mal sinnvolle Verbesserungen!",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "2.9.0",
     "reply": null
   },
@@ -65804,20 +65804,6 @@
     "provider": "swisscom",
     "app_id": "com.swisscom.tv2",
     "language": "de",
-    "review_id": "61482017-4a6f-401a-a058-9ea5183a32c7",
-    "user": "Ein Google-Nutzer",
-    "score": 2,
-    "date": "2025-08-22 08:12:48",
-    "content": "Neu am 22. August... ich kann einige Aufnahmen nicht mehr ansehen welche sowohl am TV wie auch am Browser funktionieren. Es kommt ein Popup dieser Sender sei nicht in meinem Abo... Die App wird immer schlimmer...",
-    "thumbs_up": 0,
-    "app_version": "7.3.10",
-    "reply": "Hallo Martin, vielen Dank für deine Bewertung mit 2⭐. Tut mir leid, dass du mit unserer blue TV App nicht zufrieden bist. Melde dich bitte unter www.swisscom.ch/kontakt, damit wir dies genauer überprüfen können. Liebe Grüsse Juan Online Care Team."
-  },
-  {
-    "app_name": "blue tv",
-    "provider": "swisscom",
-    "app_id": "com.swisscom.tv2",
-    "language": "de",
     "review_id": "25fb8baa-b424-4dd8-975c-a8c4217546d4",
     "user": "Ein Google-Nutzer",
     "score": 1,
@@ -89654,20 +89640,6 @@
     "thumbs_up": 0,
     "app_version": "5.0.3",
     "reply": "Hallo Boris, wir konnten den Fehler, welcher ein wiederkehrendes Login bei Nutzung der App erfordert hat, identifizieren und lösen. Wir entschuldigen uns für die Unannehmlichkeiten und würden uns freuen, wenn du der App noch eine Chance geben würdest. Liebe Grüsse, Nicole"
-  },
-  {
-    "app_name": "blue tv",
-    "provider": "swisscom",
-    "app_id": "com.swisscom.tv2",
-    "language": "de",
-    "review_id": "3a7adda8-3ad2-4faa-acca-0c9d39be7a20",
-    "user": "Ein Google-Nutzer",
-    "score": 2,
-    "date": "2020-11-11 10:27:38",
-    "content": "Griff in die Kloschüssel !!! Habe Swisscom blue TV free installiert lief vor dem update auch mit Google Chrome Cast. Andere Anbieter können es. Für mich ist die App unbrauchbar.",
-    "thumbs_up": 0,
-    "app_version": null,
-    "reply": "Hallo Harry, danke für dein Feedback. Es tut mir Leid, dass du mit unserer App nicht zufrieden bist. Wir sind uns bewusst, dass es momentan Einschränkungen und Schwierigkeiten gibt. Wir sind dabei, diese zu analysieren und schnellstmöglichst zu beheben. Wir entschuldigen uns für die Unannehmlichkeiten. Liebe Grüsse, Nicole"
   },
   {
     "app_name": "blue tv",
@@ -116820,20 +116792,6 @@
     "provider": "swisscom",
     "app_id": "com.swisscom.tv2",
     "language": "de",
-    "review_id": "b3cf420a-a60d-4d43-9581-e1e1c2ceadaa",
-    "user": "Ein Google-Nutzer",
-    "score": 2,
-    "date": "2015-11-04 06:03:20",
-    "content": "Läuft auf SAM GALAXY S5 Android 5.1 sehr schlecht, trotz 4G Netzempfang. Ruckelt, lädt gar nicht usw. Andere TV-Apps sind stabiler.",
-    "thumbs_up": 0,
-    "app_version": "1.6.1",
-    "reply": "Guten Tag, bitte stellen Sie eine ausreichend schnelle Internetverbindung sicher. Mit besten Grüssen, Swisscom"
-  },
-  {
-    "app_name": "blue tv",
-    "provider": "swisscom",
-    "app_id": "com.swisscom.tv2",
-    "language": "de",
     "review_id": "56d249bd-eb8a-4233-81d8-a52990f4fbb8",
     "user": "Ein Google-Nutzer",
     "score": 1,
@@ -141115,7 +141073,7 @@
     "score": 2,
     "date": "2018-01-17 06:41:36",
     "content": "Depuis peu, je ne peux plus du tout visualiser mes chaines payantes sportives sur mon telephone, web ou iPad.... Pourtant je n'ai plus aucun appareil connecté sur mon espace client... Je paye donc un service que je ne peux pas visualiser. C est scandaleux.",
-    "thumbs_up": 54,
+    "thumbs_up": 53,
     "app_version": "2.7.2",
     "reply": "Bonjour Bertrand, tu peux résoudre ce souci en te rendant dans ton Espace clients sous Swisscom TV pour supprimer les appareils enregistrés dans ton compte. Si tu n'y parviens pas, il te suffit de nous contacter pour un support http://bit.ly/1tsGsF8 et ton souci sera résolu directement. Salutations, Swisscom"
   },
@@ -149055,6 +149013,20 @@
     "content": "Top",
     "thumbs_up": 0,
     "app_version": "1.0.0",
+    "reply": null
+  },
+  {
+    "app_name": "blue tv",
+    "provider": "swisscom",
+    "app_id": "com.swisscom.tv2",
+    "language": "it",
+    "review_id": "27e792e1-d970-4eca-b05e-af6f14d6f83e",
+    "user": "kostadin uzun",
+    "score": 4,
+    "date": "2026-12-16 16:20:21",
+    "content": "Signori dopo che hai registrato qualcosa non si può più mandare in avanti ti tocca a guardare tutto senza la possibilità di spostare in avanti il video. Risolvete per favore grazie. Per il resto è ok",
+    "thumbs_up": 0,
+    "app_version": "7.12.5",
     "reply": null
   },
   {
@@ -180443,7 +180415,7 @@
     "content": "kann mich mit meinem Tablet nicht mehr einloggen obschon ich yallo TV Kunde bin und bezahle. einfach nur Sch......",
     "thumbs_up": 0,
     "app_version": "2.0.27",
-    "reply": null
+    "reply": "Vielen Dank für dein Feedback. Damit wir dir bei der Anmeldung helfen können, schreibe uns bitte an yallotvsupport@sunrise.net und beschreibe kurz, was beim Anmelden passiert. Wir freuen uns auf deine Nachricht."
   },
   {
     "app_name": "yallo tv",
@@ -180457,7 +180429,7 @@
     "content": "positiv: - app funktioniert auf Samsung TV - Sendungen und Werbung in der Lautstärke gleich laut. Das ging auf Zattoo nicht. negativ: - app lädt seeehr laaangsam, auch beim Senderwechsel! Das ging bei Zattoo zackiger - Beim wiedereinschalten des TV startet yallo tv app nicht automatisch und fährt dort fort, wo es beendet wurde! (trotz einstellungen am TV) Das hat mit Zattoo einwandfrei funktioniert Liebe app Entwickler, bitte bessert doch die ladezeiten nach. Danke",
     "thumbs_up": 0,
     "app_version": "2.0.26",
-    "reply": null
+    "reply": "Vielen Dank für dein ausführliches Feedback. Deine Hinweise zu den Ladezeiten und zum automatischen Start haben wir an unser Team weitergegeben. Wir arbeiten weiterhin laufend an Verbesserungen."
   },
   {
     "app_name": "yallo tv",
@@ -180471,7 +180443,7 @@
     "content": "Es gibt immer wieder kurze Unterbrüche, während ich mir eine Sendung anschaue. Oft geht es danach mehr oder weniger nahtlos weiter. Aber es kommt auch immer wieder vor, dass ich mich mitten in der nächsten oder übernächsten Sendung befinde und manuell wieder zur Sendung zurückwechseln muss, die ich mir eigentlich gerade ansehe.",
     "thumbs_up": 0,
     "app_version": "2.0.26",
-    "reply": null
+    "reply": "Vielen Dank für dein Feedback. Bitte aktualisiere die yallo TV App auf die neueste Version. Falls die Unterbrüche oder Sprünge in die nächste Sendung weiterhin auftreten, schreibe uns bitte eine Email an yallotvsupport@sunrise.net mit Sender, Datum und Uhrzeit."
   },
   {
     "app_name": "yallo tv",
@@ -186309,7 +186281,7 @@
     "content": "le programme TV de Yallo = on ne peut pas lui faire confiance, truffé d'erreurs 🤦🏼‍♂️",
     "thumbs_up": 0,
     "app_version": "2.0.27",
-    "reply": null
+    "reply": "Merci beaucoup pour ton feedback. Afin que nous puissions vérifier le guide TV, écris-nous à yallotvsupport@sunrise.net en indiquant la chaîne, la date et l'heure concernées."
   },
   {
     "app_name": "yallo tv",
@@ -187429,7 +187401,7 @@
     "content": "mi aggiungo alle tante recensioni negative segnalando che nel mio caso non è addirittura possibile fare il login: cliccando sul relativo pulsante parte un loop infinito e non si riesce. Provando a collegare il televisore all'account tramite il QR code la stessa cosa: loop infinito. Imbarazzante.",
     "thumbs_up": 0,
     "app_version": "2.0.26",
-    "reply": null
+    "reply": "Grazie mille per il tuo feedback. Per aiutarti con l'accesso, scrivici a yallotvsupport@sunrise.net descrivendo brevemente cosa succede."
   },
   {
     "app_name": "yallo tv",
