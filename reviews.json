@@ -62290,12 +62290,26 @@
     "provider": "swisscom",
     "app_id": "com.swisscom.tv2",
     "language": "de",
+    "review_id": "0a41c057-f270-4539-995a-ccdd237613be",
+    "user": "Ein Google-Nutzer",
+    "score": 1,
+    "date": "2026-12-18 14:46:49",
+    "content": "18.12.2026: auch mit dem neusten update wird die gesamte serie auf der blue tv app nicht angezeigt, auf dem tv selber (nicht handy) ist die serie verfügbar. bitte sofort beheben!! man bezahlt sehr viel geld und dann sowas... für unterwegs unbrauchbar.",
+    "thumbs_up": 2,
+    "app_version": "7.13.2",
+    "reply": "Hallo damian, danke dir für das Feedback und die Bewertung. Wir werden die Rückmeldung an unsere Entwickler weitergeben. Falls du Fragen zu einzelnen Funktionen hast, sind wir auch gern persönlich für dich da. Du kannst uns über diverse Wege erreichen: https://www.swisscom.ch/de/privatkunden/hilfe/kontakt.html. Liebe Grüsse, Corin, Online Care Team"
+  },
+  {
+    "app_name": "blue tv",
+    "provider": "swisscom",
+    "app_id": "com.swisscom.tv2",
+    "language": "de",
     "review_id": "39479b90-7c04-48a9-9d0a-99e6350af105",
     "user": "Ein Google-Nutzer",
     "score": 2,
     "date": "2026-12-13 21:26:44",
     "content": "Zurückspulen funktioniert nicht mehr...",
-    "thumbs_up": 0,
+    "thumbs_up": 2,
     "app_version": "7.12.5",
     "reply": null
   },
@@ -109531,7 +109545,7 @@
     "score": 1,
     "date": "2016-12-20 21:10:44",
     "content": "Habe schon 4x eine Sportübertragung schauen wollen, doch jedesmal kommt \"Fehler beim laden\"!!! 😠😠😠 Bin mal gespannt ob die 5.- trotzdem abgezogen werden. Swisscom ist nicht mehr das was es mal war, werde mir überlegen alles zu künden und zur Konkurenz zu wechseln, denn die sind mitlerweile ebenbürtig. Kenne bereits 5 Leute die gewechselt haben inkl. Geschäft und sind beim neuen Anbieter zufrieden.",
-    "thumbs_up": 88,
+    "thumbs_up": 87,
     "app_version": "2.1.0",
     "reply": null
   },
@@ -148999,6 +149013,20 @@
     "content": "Top",
     "thumbs_up": 0,
     "app_version": "1.0.0",
+    "reply": null
+  },
+  {
+    "app_name": "blue tv",
+    "provider": "swisscom",
+    "app_id": "com.swisscom.tv2",
+    "language": "it",
+    "review_id": "27e792e1-d970-4eca-b05e-af6f14d6f83e",
+    "user": "kostadin uzun",
+    "score": 4,
+    "date": "2026-12-18 17:05:39",
+    "content": "Signori dopo che hai registrato qualcosa non si può più mandare in avanti ti tocca a guardare tutto senza la possibilità di spostare in avanti il video. Risolvete per favore grazie. Per il resto è ok. Avete messo apposto su smartphone bisogna farlo anche su Smart TV. Grazie",
+    "thumbs_up": 0,
+    "app_version": "7.13.2",
     "reply": null
   },
   {
@@ -199715,7 +199743,7 @@
     "app_id": "ch.sunrise.mein.konto",
     "language": "de",
     "review_id": "bc9b7fa5-df9c-45f3-acb4-a1638e2dc232",
-    "user": "Felix B.",
+    "user": "Felix Bertschi",
     "score": 1,
     "date": "2022-07-01 17:16:24",
     "content": "Man hat nür Ärger mit der App. Sehr lange Ladezeiten, unübersichtlich, schlechte Struktur und Verlinkung. Spezifische Themen sucht man besser über Google, weil man sie mit der App Menüführung nicht findet. Zudem wechselt sie ständig auf Englisch. Liebe Sunrise, auch wenn ihr eine internationale Firma seit würde ich mir wenigsten in der Schweiz einen Support in geeigneter Landessprache wünschen. Seit der Fusion mit UPC ist das Niveau leider stark gesunken.",
@@ -202571,7 +202599,7 @@
     "app_id": "ch.sunrise.mein.konto",
     "language": "de",
     "review_id": "176ae2cc-c736-41fd-b7ce-c8981128139e",
-    "user": "lio",
+    "user": "Elio",
     "score": 1,
     "date": "2020-12-11 01:28:32",
     "content": "Bei der Ausführung ist ein Fehler aufgetreten. Bitte versuchen Sie es später nochmals.",
@@ -224947,7 +224975,7 @@
     "score": 2,
     "date": "2026-10-04 18:55:12",
     "content": "Non funziona non mi permette di accedere ogni volta che ce n'è bisogno perche ci sono disservizi alla rete Allora a cosa serve? Non mi connetto per sapere che tutto funziona bene",
-    "thumbs_up": 3,
+    "thumbs_up": 4,
     "app_version": "7.6.59",
     "reply": null
   },
@@ -224975,7 +225003,7 @@
     "score": 1,
     "date": "2026-08-17 09:07:55",
     "content": "Applicazione che fa pietà. Lenta, mal ottimizzata, caricamenti con pagina bianca infiniti, e ora da qualche giorno non si apre nemmeno, pagina bianca... Da un provider come Sunrise, che si occupano di telefonia mobile e non solo, mi aspetterei una app PER TELEFONO che funzioni bene!!",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "7.6.56",
     "reply": null
   },
@@ -224989,7 +225017,7 @@
     "score": 1,
     "date": "2026-06-03 07:15:38",
     "content": "Ha sempre problemi con i pagamenti mediante carta di credito e prendere 1 fr. x ricevere denaro senza lavoro é davvero discutibile",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "7.6.46",
     "reply": "Grazie mille per il suo feedback. Ci dispiace che abbia avuto difficoltà con il pagamento con carta di credito. La commissione di CHF 1.– si applica al pagamento immediato ed è parte integrante di questa funzione. Comprendiamo tuttavia che ciò possa suscitare qualche dubbio e prendiamo volentieri nota del suo feedback."
   },
@@ -225003,7 +225031,7 @@
     "score": 1,
     "date": "2026-04-02 14:14:22",
     "content": "servizio scarsissimo",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "7.6.41",
     "reply": "Grazie mille per il suo feedback. Ci dispiace sapere che non è rimasto soddisfatto del nostro servizio.\n\nPuò rispondere direttamente a questo messaggio e inviarci il suo feedback. Ci piacerebbe saperne di più sulla sua esperienza, in modo da poter migliorare in modo mirato e trovare insieme una soluzione adeguata."
   },
@@ -225017,7 +225045,7 @@
     "score": 1,
     "date": "2026-01-28 20:39:39",
     "content": "difficoltà continue a fare accesso, mi arriva sms e mi dice codice non valido, app difettosa e servizio stra costoso",
-    "thumbs_up": 1,
+    "thumbs_up": 2,
     "app_version": "7.6.36",
     "reply": null
   },
@@ -225031,7 +225059,7 @@
     "score": 1,
     "date": "2026-01-05 15:23:53",
     "content": "veramente fa schifo, sono a casa mia Lugano ricevo messaggio di benvenuto in Italia e subentra servizio Roaming...",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "7.6.36",
     "reply": null
   },
@@ -225045,7 +225073,7 @@
     "score": 1,
     "date": "2025-11-27 16:55:04",
     "content": "complimenti per l'app di bassissimo livello che avete. si blocca quasi sempre, premi i tasti e non aprono nessuna finestra e per caricare una pagina ci vogliono 6 minuti cronometrato..... assolutamente orribile.",
-    "thumbs_up": 1,
+    "thumbs_up": 2,
     "app_version": "7.6.35",
     "reply": null
   },
@@ -225059,7 +225087,7 @@
     "score": 1,
     "date": "2025-11-10 11:22:19",
     "content": "mancanza totale di serietà",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "7.6.34",
     "reply": null
   },
@@ -227271,7 +227299,7 @@
     "score": 1,
     "date": "2019-12-05 15:02:36",
     "content": "C'è da migliorare ancora. Il più delle volte si blocca , o dà una pagina bianca vuota . Quando effettuo i pagamenti delle fatture con la mia carta online , il pagamento non viene aggiornato subito, e devo farlo più volte . Per questo motivo lo scorso mese ho ricevuto un sollecito di pagamento, perché quest'ultimo non era stato aggiornato e quindi effettuato. E non è buono che questi servizi non sono aggiornati o non so, non funzionano come devono.",
-    "thumbs_up": 17,
+    "thumbs_up": 18,
     "app_version": "5.2.1",
     "reply": null
   },
