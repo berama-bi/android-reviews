@@ -6416,20 +6416,6 @@
     "provider": "wingo",
     "app_id": "com.swisscom.tv2.wingo",
     "language": "de",
-    "review_id": "c69ce663-f86c-4caf-abe5-0ad29393e32e",
-    "user": "Rolf Sieber",
-    "score": 2,
-    "date": "2026-12-20 18:23:42",
-    "content": "Aufnahmen: wieso werdenbei Serien alle Widerholungen aufgezeichnet: zB. Kassensturz: xx mal dieselbe Aufnahme???? Das darf dochnich sein?",
-    "thumbs_up": 1,
-    "app_version": "2.13.2",
-    "reply": null
-  },
-  {
-    "app_name": "wingo tv",
-    "provider": "wingo",
-    "app_id": "com.swisscom.tv2.wingo",
-    "language": "de",
     "review_id": "bf7f72f6-e3cb-49cc-97ce-9406b059cfd1",
     "user": "Rolf Sieber",
     "score": 2,
@@ -6449,7 +6435,7 @@
     "score": 3,
     "date": "2026-11-27 07:47:36",
     "content": "Replay mit Fehlermeldung...",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "2.12.5",
     "reply": null
   },
@@ -6645,7 +6631,7 @@
     "score": 1,
     "date": "2026-07-12 12:34:42",
     "content": "Müsst ihr diese App unbedingt noch schlechter machen? Die neue Darstellung der Aufnahmen, beendete und geplante Aufnahmen ducheinander angezeigt, sodass die Sortierung nach Datum nur noch ein Witz ist, ist absolut unbrauchbar. Die bisherigen Fehler und Mängel sind immer noch vorhanden und 500 Zeichen reichen nicht einmal für 2 davon. Macht doch endlich mal sinnvolle Verbesserungen!",
-    "thumbs_up": 1,
+    "thumbs_up": 2,
     "app_version": "2.9.0",
     "reply": null
   },
@@ -6925,7 +6911,7 @@
     "score": 2,
     "date": "2025-10-18 18:13:15",
     "content": "Aufnahmen funktionieren z.T. nicht. Auch Replay ist quasi unbrauchbar. Nach vorne oder hinten springen funktioniert gar nicht. Jedes Mal landet man irgendwo in der Sendung. Auch die Funktion \"weiterschauen\" funktioniert nicht. Eigentlich ist die App eine fast exakte Kopie der blue TV App, die eigentlich ziemlich gut ist. Die von Wingo hat einfach noch mehr Probleme und ist somit deutlich schlechter.",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "2.4.2",
     "reply": null
   },
@@ -14135,7 +14121,7 @@
     "score": 1,
     "date": "2025-06-03 09:06:37",
     "content": "Hallo Liebe Swisscom, ich kann mich nicht mehr anmelden! Login funktioniert nicht und wird mit einer Fehlermeldung \"Versuchen Sie es später nochmals\" quittiert!! Die Abo Daten bzw Profildaten koennen so nicht angezeigt fehler. Da kommt leider ein Systemfehler. Da ist aktuell ein Problem. Koennen Sie das bitte fixen? So ist die App unbrauchbar und jaa liebe SC App x-mal de-installiert und installiert. Danke für eine schnelle Lösung.",
-    "thumbs_up": 62,
+    "thumbs_up": 63,
     "app_version": "11.22.1",
     "reply": "Hallo Roberto, vielen Dank für deine Bewertung und das Feedback. Es tut mir leid zu lesen, dass Probleme mit der App bestehen. Dieses Problem ist bei unseren Spezialisten bekannt und wird schnellstmöglich behoben. Bitte habe noch etwas Geduld und Verständnis. Wünsche dir einen wunderschönen Tag und sende liebe Grüsse, Dorothea Online Care Team 🌷"
   },
@@ -62323,7 +62309,7 @@
     "score": 2,
     "date": "2026-12-21 18:47:49",
     "content": "In der aktuellen Version werden die Serien-Aufnahmen völlig chaotisch dargestellt! Teilweise fehlt der Button Aufnahme und die Episoden sind nicht auswählbar!",
-    "thumbs_up": 0,
+    "thumbs_up": 2,
     "app_version": "7.13.2",
     "reply": null
   },
@@ -62365,7 +62351,7 @@
     "score": 1,
     "date": "2026-12-18 14:46:49",
     "content": "18.12.2026: auch mit dem neusten update wird die gesamte serie auf der blue tv app nicht angezeigt, auf dem tv selber (nicht handy) ist die serie verfügbar. bitte sofort beheben!! man bezahlt sehr viel geld und dann sowas... für unterwegs unbrauchbar.",
-    "thumbs_up": 5,
+    "thumbs_up": 6,
     "app_version": "7.13.2",
     "reply": "Hallo damian, danke dir für das Feedback und die Bewertung. Wir werden die Rückmeldung an unsere Entwickler weitergeben. Falls du Fragen zu einzelnen Funktionen hast, sind wir auch gern persönlich für dich da. Du kannst uns über diverse Wege erreichen: https://www.swisscom.ch/de/privatkunden/hilfe/kontakt.html. Liebe Grüsse, Corin, Online Care Team"
   },
@@ -122812,6 +122798,20 @@
     "provider": "swisscom",
     "app_id": "com.swisscom.tv2",
     "language": "fr",
+    "review_id": "f8a35275-8063-4c76-b14b-4e2ece6fc5b5",
+    "user": "Adelina Mancini",
+    "score": 1,
+    "date": "2026-12-25 09:54:35",
+    "content": "ça devient la galère pour regarder les enregistrements de séries depuis l'application sur mon samsung S22 + ultra. plus aucun épisode s'affiche impossible de lancer la vision des épisodes.... ils n'apparaissent plus sur la liste quand on clique sur l'icône pour la regarder. j'ai enregistré et archivé des séries pour les regarder tranquillement depuis mon téléphone quand je ne suis pas à la maison et RIEN. on paye une blinde et ça plante. bref... est-ce possible d'avoir une explication. merci",
+    "thumbs_up": 0,
+    "app_version": "7.13.2",
+    "reply": null
+  },
+  {
+    "app_name": "blue tv",
+    "provider": "swisscom",
+    "app_id": "com.swisscom.tv2",
+    "language": "fr",
     "review_id": "d15e9e75-fd29-4197-ada3-a1b37af8f580",
     "user": "narcisse Loic",
     "score": 4,
@@ -157560,20 +157560,6 @@
     "provider": "yallo",
     "app_id": "ch.yallo.selfcare",
     "language": "de",
-    "review_id": "be6eddc4-a657-4799-b913-a2bcb8df1163",
-    "user": "1001",
-    "score": 1,
-    "date": "2026-11-11 14:42:27",
-    "content": "Reine Katastrophe Finger weg von yallo und co. ich musste 8. mal kontakt aufnehmen um ein Abo zu kündigen. Dann abo gekündigt auf ende 2025 aber das gekündigte abo wird immer noch bis heute 2026 berechnet. wieder kontaktiert beim weiterleiten wurde die verbindung einfach unterbrochen. Niemand ruft oder schreibt zurück und die yallo app ist auch richtig schlecht sehr langsam jedes mal sprache umstellen. in ein paar monaten ist bei mir ruhe. Alle abos gekündigt. chatbot reine zeitverschwendung.",
-    "thumbs_up": 2,
-    "app_version": "5.5.0",
-    "reply": null
-  },
-  {
-    "app_name": "my yallo",
-    "provider": "yallo",
-    "app_id": "ch.yallo.selfcare",
-    "language": "de",
     "review_id": "54ea16cb-6c4c-4a01-aa6a-6f2c5100c2b7",
     "user": "Ä U",
     "score": 1,
@@ -188689,6 +188675,20 @@
     "content": "l'app in se non è utile, manca una panoramica dell'utilizzo dei dati. basta copiare l'app Yallo per avere un app completa. è pesante, impiega molto tempo per passare da una pagina a un'altra, è frustrante da far rallentare pure il telefono. modifiche da fare; aggiungere consumi, telefonate e dati. alleggerire l'app.",
     "thumbs_up": 1,
     "app_version": "5.2.0",
+    "reply": null
+  },
+  {
+    "app_name": "mysunrise",
+    "provider": "sunrise",
+    "app_id": "ch.sunrise.mein.konto",
+    "language": "de",
+    "review_id": "f324f255-8cf4-4be4-af4d-bc3ecac4f69c",
+    "user": "Wanda Eises",
+    "score": 1,
+    "date": "2026-12-24 14:05:57",
+    "content": "Beratung war sehr schlecht.",
+    "thumbs_up": 0,
+    "app_version": "7.6.64",
     "reply": null
   },
   {
@@ -257161,7 +257161,7 @@
     "score": 1,
     "date": "2026-12-17 11:54:34",
     "content": "nul chaque mois une mise a jour et o dois remettre les e mail mot de passe et quand on a fais avec reconnaissance bio cest chiant comme tout..... du coup les facture on paye pas car relou et on reçoit des rappelles et majoration.... simplement car vos mise a jour font tt sauté chaque fois le toute..... a quoi bon",
-    "thumbs_up": 2,
+    "thumbs_up": 3,
     "app_version": "1.0.64",
     "reply": null
   },
@@ -261935,7 +261935,7 @@
     "score": 2,
     "date": "2026-11-20 22:16:49",
     "content": "impossible de l utiliser depuis cet apres midi. les rubrique n apparaisse plus sans rentrer dans le menu et en ressortir à chaque utilisations. Depuis 06.26 de nouveaux des problèmes! impossible de visualiser les infos ou enregistrer depuis le smartphone et beaucoup de latence sur la tv box. Faite le nécessaire. ont paye les factures!!!! vous avez tellement d avis négatifs l. qu attendez vous. votre hotline ne résoud rien !",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "2.2643.0",
     "reply": "Bonjour Rony, veuillez contacter notre service d'assistance téléphonique au 0800 700 500 afin que nous puissions vous aider. Cordialement, Sarah"
   },
@@ -261994,20 +261994,6 @@
     "thumbs_up": 2,
     "app_version": "2.2612.0",
     "reply": "We're sorry to hear that the app hasn't met your expectations. We appreciate your honest feedback and understand that you'd like to see more features and improvements. We'll gladly pass your comments on to the responsible team.\n\nKind regards,\nNimrod"
-  },
-  {
-    "app_name": "salt tv",
-    "provider": "salt",
-    "app_id": "salt.tv.play",
-    "language": "fr",
-    "review_id": "cdf1159e-40f5-4703-bdf2-70d4574893ad",
-    "user": "Stacy Linsey Frank",
-    "score": 2,
-    "date": "2026-08-22 00:02:39",
-    "content": "Beaucoup de beug depuis plusieurs mois, souvent impossible de regarder une autre chaîne. Ça laisse ce qu'on regardait.",
-    "thumbs_up": 1,
-    "app_version": "2.2612.0",
-    "reply": null
   },
   {
     "app_name": "salt tv",
