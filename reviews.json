@@ -62393,7 +62393,7 @@
     "score": 1,
     "date": "2026-12-21 11:41:37",
     "content": "leider funktioniert die App auf dem Tablet nicht mehr so wie früher. wenn ich eine Serie mit mehreren Staffen wel he ich aufgenomenhabe anschauen möchte, fehlt die Hälfte der Staffeln, resp. wird mir nur noch die letzte Staffel angezeigt oder gar nix mehr. Mehrmaliges löschen und neu installieren auch nicht. Echt mühsam",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "7.13.2",
     "reply": null
   },
@@ -62407,7 +62407,7 @@
     "score": 1,
     "date": "2026-12-20 06:30:17",
     "content": "was soll ich sagen,ich schliesse mich den anderen an,zur Zeit funktioniert die App einfach nicht. Aufnahmen sind nicht mehr vorhanden,sogar die im Archiv,aber auf der TV Box sind alle da.es werden einem Serien angezeigt mit einer Folge,beim abspielen ist nichts vorhanden.Oder es kommt \"Aufgrund einer Programmänderung seitens des Senders konnte dieser Inhalt leider nicht aufgezeichnet werden\" wie bitte???",
-    "thumbs_up": 4,
+    "thumbs_up": 5,
     "app_version": null,
     "reply": null
   },
@@ -62421,7 +62421,7 @@
     "score": 1,
     "date": "2026-12-18 14:46:49",
     "content": "18.12.2026: auch mit dem neusten update wird die gesamte serie auf der blue tv app nicht angezeigt, auf dem tv selber (nicht handy) ist die serie verfügbar. bitte sofort beheben!! man bezahlt sehr viel geld und dann sowas... für unterwegs unbrauchbar.",
-    "thumbs_up": 7,
+    "thumbs_up": 8,
     "app_version": "7.13.2",
     "reply": "Hallo damian, danke dir für das Feedback und die Bewertung. Wir werden die Rückmeldung an unsere Entwickler weitergeben. Falls du Fragen zu einzelnen Funktionen hast, sind wir auch gern persönlich für dich da. Du kannst uns über diverse Wege erreichen: https://www.swisscom.ch/de/privatkunden/hilfe/kontakt.html. Liebe Grüsse, Corin, Online Care Team"
   },
@@ -62449,7 +62449,7 @@
     "score": 1,
     "date": "2026-12-13 18:12:44",
     "content": "Unsere Aufnahmen nicht abrufbar. Mit Home TV, über die TV-Box alle Aufnahmen verfügbar. Auf unseren Handys und dem Tablet sind die teilweise weg? Bildtafel ist da. Keine Episoden. Haben Swisscom TV und Internet, dachten das läuft zuverlässig. Mit div. Abos kostet das jeden Monat über 240 Sfr.! Superteuer! Samsung S23 Ultra Samsung S23 + Samsung Galaxy Tab S10 Ultra Handys mit Swisscom Abos Tablet über Swisscom Router-WLAN App deinstalliert und neu geladen, Cache leeren, etc etc. Nix hilft.",
-    "thumbs_up": 3,
+    "thumbs_up": 4,
     "app_version": "7.13.0",
     "reply": null
   },
@@ -62869,7 +62869,7 @@
     "score": 5,
     "date": "2026-10-17 10:06:03",
     "content": "War und ist beste Unterhaltung.",
-    "thumbs_up": 0,
+    "thumbs_up": 1,
     "app_version": "7.11.0",
     "reply": null
   },
@@ -63457,7 +63457,7 @@
     "score": 1,
     "date": "2026-08-13 20:54:41",
     "content": "so, mal wieder ein tolles update: nun funktioniert eigentlich gar nichts mehr. links rechts scrollen geht nach lust und laune, rauf und runter dito. einen film starten quittiert sie mit \" die app reagiert nicht, warten ..... und das kommt dann immer wieder. und nein, ich will die app nicht neu installieren, denn dann ist dank dem bescheuerten format, alles heruntergeladene verloren. ES NERVT GEWALTIG ! blue tv kostet geld. bei den letzten problemen habt ihr monate gebraucht. null sterne",
-    "thumbs_up": 3,
+    "thumbs_up": 4,
     "app_version": "7.9.3",
     "reply": null
   },
@@ -81839,7 +81839,7 @@
     "score": 5,
     "date": "2021-09-03 17:43:25",
     "content": "Alte Bewertung war Negativ. Ich bin zufrieden mit dem Angebot, jedoch werden aufgenommene Filme/Serien obwohl ich sie +5min (A+E) Aufnahmdauer eingestellt habe zumteil abgeschnitten.",
-    "thumbs_up": 1,
+    "thumbs_up": 2,
     "app_version": "5.2.3",
     "reply": "Hallo, danke für deine positive Rückmeldung. Es freut mich sehr zu lesen, dass du mit unserer App und dem Angebot zufrieden bist!😊👍 Ich wünsche dir einen angenehmen Start in die neue Woche und liebe Grüsse, Nicole Online Care Team"
   },
@@ -122854,6 +122854,20 @@
     "provider": "swisscom",
     "app_id": "com.swisscom.tv2",
     "language": "fr",
+    "review_id": "02016f73-b722-4c78-abe4-24a019e98e67",
+    "user": "Corinne Dupertuis",
+    "score": 4,
+    "date": "2026-12-28 14:13:03",
+    "content": "bien",
+    "thumbs_up": 0,
+    "app_version": "7.13.2",
+    "reply": null
+  },
+  {
+    "app_name": "blue tv",
+    "provider": "swisscom",
+    "app_id": "com.swisscom.tv2",
+    "language": "fr",
     "review_id": "0be15e65-3c7b-4b64-8e40-cde8db1e1320",
     "user": "Frédéric Schmutz",
     "score": 5,
@@ -151876,20 +151890,6 @@
     "provider": "swisscom",
     "app_id": "com.swisscom.tv2",
     "language": "it",
-    "review_id": "b44cc35a-51cc-458e-8931-9cb04cd31b67",
-    "user": "Un utente Google",
-    "score": 5,
-    "date": "2021-05-30 15:20:02",
-    "content": "Ma lapp è totalmente gratis da scaricare?",
-    "thumbs_up": 0,
-    "app_version": null,
-    "reply": "Ciao iosef, scaricare l'App è completamente gratis. Cari saluti, Yari Online Care Team"
-  },
-  {
-    "app_name": "blue tv",
-    "provider": "swisscom",
-    "app_id": "com.swisscom.tv2",
-    "language": "it",
     "review_id": "36f06eb5-1438-4926-88d1-03b30f9a6bff",
     "user": "Marco Schiliro",
     "score": 1,
@@ -157621,7 +157621,7 @@
     "score": 1,
     "date": "2026-12-25 23:24:45",
     "content": "Reine Katastrophe Finger weg von yallo und co. ich musste 8. mal kontakt aufnehmen um ein Abo zu kündigen. Dann abo gekündigt auf ende 2025 aber das gekündigte abo wird immer noch bis heute 2026 berechnet. wieder kontaktiert beim weiterleiten wurde die verbindung einfach unterbrochen. Niemand ruft oder schreibt zurück und die yallo app ist auch richtig schlecht sehr langsam jedes mal sprache umstellen. Alle abos gekündigt. chatbot reine zeitverschwendung.",
-    "thumbs_up": 2,
+    "thumbs_up": 3,
     "app_version": "5.5.0",
     "reply": null
   },
@@ -157677,7 +157677,7 @@
     "score": 1,
     "date": "2026-09-11 13:16:26",
     "content": "Der Kundenservice von Yallo ist eine Enttäuschung. Ich habe innerhalb einer Woche fünf E-Mails bezüglich einer falschen Rechnung gesendet (mein Abo läuft erst seit einer Woche!). Man erhält zwar umgehend automatische Bestätigungen mit Fallnummern, eine echte Bearbeitung findet jedoch nicht statt. Anschliessend passiert tagelang nichts. Auf automatische Textbausteine als Reaktion auf diese Bewertung kann ich verzichten – lösen Sie stattdessen einfach das Problem und stellen Sie korrekte Rechnunge",
-    "thumbs_up": 2,
+    "thumbs_up": 3,
     "app_version": "5.2.0",
     "reply": null
   },
@@ -157747,7 +157747,7 @@
     "score": 1,
     "date": "2026-07-22 11:04:01",
     "content": "Ich habe seit mehreren Wochen kein Netz, obwohl alle Rechnungen gezahlt wurden. Nach gefühlten 200 Nachrichten mit einem ChatBot wird man an einen Supportmitarbeiter verwiesen, der auch bicht helfen konnte, sondern meinte, die Anfrage würde weitergeleitet. Seitdem habe ich nichts mehr gehört. Wirklich enttäuschend. Seit knapp einem Monat habe ich kein funktionierendes Telefon mehr und der Kundenservice ist wirklich unterirdisch.",
-    "thumbs_up": 5,
+    "thumbs_up": 6,
     "app_version": "5.2.0",
     "reply": null
   },
@@ -180724,20 +180724,6 @@
     "thumbs_up": 0,
     "app_version": "2.0.21",
     "reply": "Herzlichen Dank für dein positives Feedback! Dein Vertrauen motiviert uns, kontinuierlich an Verbesserungen zu arbeiten."
-  },
-  {
-    "app_name": "yallo tv",
-    "provider": "yallo",
-    "app_id": "com.smith.production",
-    "language": "de",
-    "review_id": "8638ec3b-5b9a-4cad-a938-e8238b816b71",
-    "user": "Bree Wue",
-    "score": 3,
-    "date": "2026-08-23 18:03:30",
-    "content": "Audio: Sprachumstellung (Originalsprache) schaltet nicht auf TV-Gerät via Cast. Bei alter Version hat es reibungslos funktionierte.",
-    "thumbs_up": 0,
-    "app_version": "2.0.19",
-    "reply": null
   },
   {
     "app_name": "yallo tv",
@@ -263743,6 +263729,20 @@
     "content": "Can't login with my credentials",
     "thumbs_up": 4,
     "app_version": "2.15.1",
+    "reply": null
+  },
+  {
+    "app_name": "coop mobile",
+    "provider": "coop mobile",
+    "app_id": "com.swisscom.coopmobile",
+    "language": "de",
+    "review_id": "edf105f2-d33f-4561-8908-16e25d706510",
+    "user": "Stefan Waldvogel",
+    "score": 1,
+    "date": "2026-12-29 03:00:37",
+    "content": "die App bringt keinen Vorteil gegenüber dem Web Login. Sehr rudimentär aufgebaut, kein Fingerprint, kein Speichern des Benutzernamens. Verbraucht nur Speicherplatz. Das geht heute besser.",
+    "thumbs_up": 2,
+    "app_version": "1.2.0",
     "reply": null
   },
   {
